@@ -1,0 +1,21 @@
+[project]
+name = "mok-big-data"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "gshjis",email = "ilya.togan@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy (>=2.5.2,<3.0.0)",
+    "psycopg2-binary (>=2.9.10,<3.0.0)",
+    "minio (>=7.2.15,<8.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "mok_big_data", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,20 @@
+.venv
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.mypy_cache/
+.ruff_cache/
+
+# Local infrastructure state
+.env
+logs/
+data/
+postgres-data/
+minio-data/
+spark-events/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
